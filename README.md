@@ -4,7 +4,7 @@
 
 **Yusuf Meric Karadag &nbsp;·&nbsp; Gulay Oklan &nbsp;·&nbsp; Seref Baris Cagliyan &nbsp;·&nbsp; Umut Ozdemir &nbsp;·&nbsp; Emre Akbas**
 
-[ECCV 2026 Workshop on Explainable Computer Vision (eXCV)] (https://excv-workshop.github.io)
+[ECCV 2026 Workshop on Explainable Computer Vision (eXCV)](https://excv-workshop.github.io)
 
 [Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Leaderboard](#leaderboard) &nbsp;|&nbsp; [Citation](#citation)
 
