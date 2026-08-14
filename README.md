@@ -6,7 +6,7 @@
 
 [ECCV 2026 Workshop on Explainable Computer Vision (eXCV)](https://excv-workshop.github.io)
 
-[Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Leaderboard](#Leaderboard (Last Updated: 14.08.2026)) &nbsp;|&nbsp; [Citation](#citation)
+[Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Leaderboard](#leaderboard) &nbsp;|&nbsp; [Citation](#citation)
 
 </div>
 
@@ -67,9 +67,11 @@ Even with a pairwise interface, comparing CBM explanations is a difficult judgme
 
 Validated against this human reference, the 1–9 score-sum council recovers **70.7%** of strict human preference rankings (CBM-only, no ties) and **56.9%** of rankings including ties. Both alignment values are well above chance levels 50.0% and 34.9% respectively. Alignment rises to **83.3%** (CBM-only) and **75.6%** (with ties) on the subset of items where human annotators unanimously agree.
 
-## Leaderboard (Last Updated: 14.08.2026)
+## Leaderboard
 
 CBX-Bench scores are computed with the validated 1–9 score-sum MLLM council and normalized to $[0, 1]$. Scores below are computed on the fixed 100-image evaluation subset for each dataset. Test accuracy is classification accuracy on the corresponding full test set. **Bold** marks the top value per metric within each dataset.
+
+(Last Updated: 14.08.2026)
 
 ### CUB-200
 
@@ -100,7 +102,6 @@ CBX-Bench scores are computed with the validated 1–9 score-sum MLLM council an
 | 3 | VLG-CBM | NeurIPS'24 | 0.5817 | 41.92 |
 
 (CaBM and V2C-CBM explanations are not available on this dataset.)
-
 ## Submitting to CBX-Bench
 
 CBX-Bench is a living benchmark. Authors of new CBM methods can submit predictions and top-5 concept contributions; we score them with the validated MLLM council and add the method to the [leaderboard](#leaderboard).
