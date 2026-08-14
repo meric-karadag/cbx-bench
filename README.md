@@ -6,7 +6,7 @@
 
 ECCV 2026 Workshop on Explainable Computer Vision (eXCV)
 
-[Paper](#) &nbsp;|&nbsp; [Workshop](https://excv-workshop.github.io) &nbsp;|&nbsp; [Leaderboard](#leaderboard) &nbsp;|&nbsp; [Citation](#citation)
+[Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Workshop](https://excv-workshop.github.io) &nbsp;|&nbsp; [Leaderboard](#leaderboard) &nbsp;|&nbsp; [Citation](#citation)
 
 </div>
 
@@ -67,37 +67,37 @@ Even with a pairwise interface, comparing CBM explanations is a difficult judgme
 
 Validated against this human reference, the 1–9 score-sum council recovers **70.7%** of strict human preference rankings (CBM-only, no ties) and **56.9%** of rankings including ties. Both alignment values are well above chance levels 50.0% and 34.9% respectively. Alignment rises to **83.3%** (CBM-only) and **75.6%** (with ties) on the subset of items where human annotators unanimously agree.
 
-## Leaderboard
+## Leaderboard (Last Updated: 14.08.2026)
 
-CBX-Bench scores are computed with the validated 1–9 score-sum MLLM council and normalized to $[0, 1]$. Scores below are computed on the fixed 100-image evaluation subset for each dataset. **Bold** marks the top score per dataset.
+CBX-Bench scores are computed with the validated 1–9 score-sum MLLM council and normalized to $[0, 1]$. Scores below are computed on the fixed 100-image evaluation subset for each dataset. Test accuracy is classification accuracy on the corresponding full test set. **Bold** marks the top value per metric within each dataset.
 
 ### CUB-200
 
-| Rank | Method | Venue | CBX-Bench score |
-| ---: | --- | --- | ---: |
-| 1 | **CaBM** | ECCV'26 | **0.7088** |
-| 2 | VLG-CBM | NeurIPS'24 | 0.5902 |
-| 3 | CBM-Suite | CVPR'26 | 0.4905 |
-| 4 | LF-CBM | ICLR'23 | 0.4855 |
-| 5 | V2C-CBM | AAAI'25 | 0.3088 |
+| Rank | Method | Venue | CBX-Bench score | Test acc. (%) |
+| ---: | --- | --- | ---: | ---: |
+| 1 | **CaBM** | ECCV'26 | **0.7088** | 76.92 |
+| 2 | VLG-CBM | NeurIPS'24 | 0.5902 | 75.79 |
+| 3 | CBM-Suite | CVPR'26 | 0.4905 | **86.73** |
+| 4 | LF-CBM | ICLR'23 | 0.4855 | 74.31 |
+| 5 | V2C-CBM | AAAI'25 | 0.3088 | 83.00 |
 
 ### ImageNet-100
 
-| Rank | Method | Venue | CBX-Bench score |
-| ---: | --- | --- | ---: |
-| 1 | **CaBM** | ECCV'26 | **0.7372** |
-| 2 | VLG-CBM | NeurIPS'24 | 0.5528 |
-| 3 | CBM-Suite | CVPR'26 | 0.5495 |
-| 4 | LF-CBM | ICLR'23 | 0.5000 |
-| 5 | V2C-CBM | AAAI'25 | 0.3706 |
+| Rank | Method | Venue | CBX-Bench score | Test acc. (%) |
+| ---: | --- | --- | ---: | ---: |
+| 1 | **CaBM** | ECCV'26 | **0.7372** | 75.12 |
+| 2 | VLG-CBM | NeurIPS'24 | 0.5528 | 73.15 |
+| 3 | CBM-Suite | CVPR'26 | 0.5495 | 81.56 |
+| 4 | LF-CBM | ICLR'23 | 0.5000 | 71.95 |
+| 5 | V2C-CBM | AAAI'25 | 0.3706 | **84.10** |
 
 ### Places365
 
-| Rank | Method | Venue | CBX-Bench score |
-| ---: | --- | --- | ---: |
-| 1 | **CBM-Suite** | CVPR'26 | **0.6047** |
-| 2 | LF-CBM | ICLR'23 | 0.5955 |
-| 3 | VLG-CBM | NeurIPS'24 | 0.5817 |
+| Rank | Method | Venue | CBX-Bench score | Test acc. (%) |
+| ---: | --- | --- | ---: | ---: |
+| 1 | **CBM-Suite** | CVPR'26 | **0.6047** | **54.64** |
+| 2 | LF-CBM | ICLR'23 | 0.5955 | 43.68 |
+| 3 | VLG-CBM | NeurIPS'24 | 0.5817 | 41.92 |
 
 (CaBM and V2C-CBM explanations are not available on this dataset.)
 
