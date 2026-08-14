@@ -103,9 +103,74 @@ CBX-Bench scores are computed with the validated 1–9 score-sum MLLM council an
 
 ## Submitting to CBX-Bench
 
-CBX-Bench is intended as a living benchmark: authors of new CBM methods will be able to submit their model's predictions and top-5 concept contributions for the fixed evaluation images, to be scored by the validated MLLM council and added to the leaderboard.
+CBX-Bench is a living benchmark. Authors of new CBM methods can submit predictions and top-5 concept contributions; we score them with the validated MLLM council and add the method to the [leaderboard](#leaderboard).
 
-**The submission procedure is coming soon.** In the meantime, feel free to open an issue if you'd like your CBM included.
+Submit by **opening a GitHub issue**. One issue per method (or per method version). Unpublished and in-progress work is welcome: you do not need a paper to get a CBX-Bench score.
+
+### 1. Fill the official templates
+
+Download the JSONL templates in [`submission_templates/`](submission_templates/):
+
+| Dataset | Template | Lines |
+| --- | --- | ---: |
+| CUB-200 | [`cub_submission_template.jsonl`](submission_templates/cub_submission_template.jsonl) | 1000 |
+| ImageNet-100 | [`imagenet100_submission_template.jsonl`](submission_templates/imagenet100_submission_template.jsonl) | 1000 |
+| Places365 | [`places365_submission_template.jsonl`](submission_templates/places365_submission_template.jsonl) | 1000 |
+
+You may submit any non-empty subset of the three datasets. Each submitted file must keep all 1000 lines. Do not add, drop, or reorder records, and do not change `dataset`, `img_path`, or `gt_class`.
+
+Each line is one image:
+
+```json
+{
+  "dataset": "cub",
+  "img_path": "196.House_Wren/House_Wren_0139_187177.jpg",
+  "gt_class": "House Wren",
+  "pred_class": "House Wren",
+  "top_concepts": ["pale brown upperparts", "a small, conical bill", "..."],
+  "concept_weights": [0.92, 0.70, 0.64, 0.55, 0.51]
+}
+```
+
+Fill only:
+
+- `pred_class` — the class predicted by your CBM
+- `top_concepts` — the top 5 concepts supporting that predicted class, ranked by concept contribution (concept activation × classifier weight for the predicted class)
+- `concept_weights` — the corresponding contribution scores; same length as `top_concepts` (raw scores are fine; we normalize them for judging)
+
+The first three lines of each template are filled as format examples. Replace them with your model's outputs like every other line.
+
+Images follow the standard dataset layouts used by the original CBM papers (CUB-200-2011 test split, ImageNet-100 validation split, Places365-Standard validation). `img_path` is relative to that split root.
+
+We evaluate a **hidden 100-image subset** of each 1000-image file (one image from each of 100 classes). Please run your CBM on every listed image.
+
+### 2. Open an issue and share a Google Drive link
+
+In the issue, include:
+
+- Method name as it should appear on the leaderboard
+- If the method is published, please share the paper title, venue/year, and a URL (arXiv or PDF). If it is not published, please say so.
+- Optional code / model URL
+- Optional full test-set accuracy for each submitted dataset (reported in the leaderboard next to the CBX-Bench score)
+- Which datasets you are submitting
+- Optional short (2–3 sentence) description of the method
+- A **public Google Drive link** to a folder with at most the three filled JSONL files
+
+Please put the `.jsonl` files in the Drive folder directly (do not zip them). Use the official template filenames, or `{method}_cub.jsonl`, `{method}_imagenet100.jsonl`, `{method}_places365.jsonl`.
+
+The Drive folder must be shared as **anyone with the link can view**. Do not use “restricted” sharing and do not set an expiry date. We cannot process submissions that require an access request.
+
+Please do not paste JSONL contents into the issue body, and please do not attach files to the issue.
+
+### 3. What we do after you submit
+
+1. We check the schema (1000 lines, unchanged paths/labels, `top_concepts` aligned with `concept_weights`).
+2. We score the hidden evaluation images with the official 1–9 score-sum MLLM council.
+3. We post dataset-level CBX-Bench scores on the issue and update this README leaderboard. Unpublished methods are listed with venue *unpublished* until you send a citation.
+
+We aim to process complete submissions within about two weeks. Incomplete files, restricted Drive links, or modified templates will delay review; we will comment on the issue with what to fix.
+
+Please submit a method only once unless you are releasing a new version. If you resubmit, say what changed.
 
 ## MLLM judge prompts
 

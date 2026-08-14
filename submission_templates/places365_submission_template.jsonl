@@ -1,0 +1,1000 @@
+{"dataset": "places365", "img_path": "Places365_val_00002433.jpg", "gt_class": "b / bedchamber", "pred_class": "b / bedchamber", "top_concepts": ["a twin-sized bed", "a bed", "usually with a bed", "may have a curtain or screen", "may have child-sized furniture"], "concept_weights": [2.4684720039367676, 1.7856268882751465, 1.495869755744934, 1.195307731628418, 0.877889096736908]}
+{"dataset": "places365", "img_path": "Places365_val_00000055.jpg", "gt_class": "b / bedchamber", "pred_class": "b / bedchamber", "top_concepts": ["a twin-sized bed", "a bed", "usually with a bed", "a drive-thru speaker", "outdoor"], "concept_weights": [2.025390863418579, 1.4843530654907227, 1.1778221130371094, 0.7141025066375732, 0.6749579310417175]}
+{"dataset": "places365", "img_path": "Places365_val_00000257.jpg", "gt_class": "b / bedchamber", "pred_class": "b / bedchamber", "top_concepts": ["a twin-sized bed", "a bed", "royalty", "usually with a bed", "may have a curtain or screen"], "concept_weights": [3.3992745876312256, 2.2551567554473877, 1.8538068532943726, 1.8477171659469604, 1.7964287996292114]}
+{"dataset": "places365", "img_path": "Places365_val_00003040.jpg", "gt_class": "b / bedchamber", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003319.jpg", "gt_class": "b / bedchamber", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002714.jpg", "gt_class": "b / bedchamber", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004394.jpg", "gt_class": "b / bedchamber", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001155.jpg", "gt_class": "b / bedchamber", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002493.jpg", "gt_class": "b / bedchamber", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000801.jpg", "gt_class": "b / bedchamber", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000874.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001779.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000038.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003758.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002732.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005932.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000927.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002998.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002929.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004980.jpg", "gt_class": "w / wind farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004727.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002228.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000102.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002862.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000079.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004512.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001229.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001655.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002269.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000812.jpg", "gt_class": "i / industrial area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000477.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002413.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002867.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005202.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006438.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002157.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001054.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004805.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003942.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003878.jpg", "gt_class": "d / doorway / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006303.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005027.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008324.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001373.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008132.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006206.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007149.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001065.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008256.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003640.jpg", "gt_class": "a / airport terminal", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001164.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000091.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001595.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006645.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005537.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000030.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006804.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007229.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006885.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001023.jpg", "gt_class": "m / motel", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003312.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007239.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002813.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002542.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002384.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003486.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000709.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005812.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007027.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003514.jpg", "gt_class": "s / swimming hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005843.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004636.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002308.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003814.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001802.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004355.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000025.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001234.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000970.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000906.jpg", "gt_class": "o / ocean", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005288.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003421.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005570.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002440.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002711.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003495.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004122.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002508.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001952.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007289.jpg", "gt_class": "b / berth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002408.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000546.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002466.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005000.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005426.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005519.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001861.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002650.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001627.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001505.jpg", "gt_class": "c / closet", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000057.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004170.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005942.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003313.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008509.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004220.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001657.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007125.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004405.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004137.jpg", "gt_class": "g / galley", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004564.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007172.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009672.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001971.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007473.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000648.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004982.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001906.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006128.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004583.jpg", "gt_class": "t / ticket booth", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003618.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004494.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003934.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003236.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004784.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000037.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005383.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007433.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001888.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003416.jpg", "gt_class": "d / dressing room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008896.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004745.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000902.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003069.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001143.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000267.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002706.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005603.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003326.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004820.jpg", "gt_class": "p / plaza", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006967.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002863.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005479.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006021.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004195.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004743.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004463.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004142.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007716.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005422.jpg", "gt_class": "w / wet bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000691.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000563.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004543.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004424.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006294.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000020.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004309.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000033.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003756.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004031.jpg", "gt_class": "f / florist shop / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004456.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004726.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002190.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000402.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001970.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001240.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002559.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001741.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003404.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002565.jpg", "gt_class": "s / swamp", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005558.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003443.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008652.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001019.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005475.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001350.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003402.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000964.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007993.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006314.jpg", "gt_class": "h / hangar / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005946.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005577.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006550.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003081.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002399.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002131.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000863.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001521.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003801.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003435.jpg", "gt_class": "r / river", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002174.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004089.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006625.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002075.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007213.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000140.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003131.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005641.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006362.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004337.jpg", "gt_class": "m / mezzanine", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007586.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000699.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001272.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000974.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002963.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002123.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008193.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007344.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006211.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000530.jpg", "gt_class": "c / candy store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007834.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004878.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004816.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003550.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002545.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001193.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000371.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007941.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004121.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006131.jpg", "gt_class": "d / desert / vegetation", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002442.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002435.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001074.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000009.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000799.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001520.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004609.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001238.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001133.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007384.jpg", "gt_class": "f / forest / broadleaf", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000696.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004134.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005561.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003752.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003689.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006811.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002881.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002955.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006263.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005707.jpg", "gt_class": "s / shoe shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004336.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004696.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005665.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000585.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002215.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004509.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001089.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005586.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001532.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004106.jpg", "gt_class": "w / watering hole", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004589.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004545.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000860.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005514.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002359.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001668.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002507.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004912.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005550.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002447.jpg", "gt_class": "b / baseball field", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004672.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006019.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000618.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004381.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002035.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001173.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002452.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005204.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001642.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006064.jpg", "gt_class": "f / farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000510.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003875.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001823.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002068.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002402.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001432.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006376.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002842.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003031.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004575.jpg", "gt_class": "m / mountain snowy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000203.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006736.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002282.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004591.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000774.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002583.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004722.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004811.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000256.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002245.jpg", "gt_class": "c / courtyard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002576.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006273.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006328.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003850.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004965.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006574.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004126.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004378.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000958.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005574.jpg", "gt_class": "b / bank vault", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004242.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002975.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007325.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000887.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003300.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002959.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006386.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002025.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004989.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003132.jpg", "gt_class": "s / sushi bar", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005142.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008045.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003161.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006928.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000751.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003260.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002097.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005349.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006194.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001846.jpg", "gt_class": "t / tree farm", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000810.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001947.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006297.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006829.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006660.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007100.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005813.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007590.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001142.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003585.jpg", "gt_class": "c / cliff", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004275.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004401.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000466.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001217.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003217.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002150.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002242.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002436.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003505.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000127.jpg", "gt_class": "t / temple / asia", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008771.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007302.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009112.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005822.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008577.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002537.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004083.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003642.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007448.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002354.jpg", "gt_class": "b / balcony / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000815.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002858.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005731.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002832.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006037.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002492.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001845.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000788.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001310.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004666.jpg", "gt_class": "m / museum / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007292.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000635.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003476.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003976.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004188.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004187.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001328.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006230.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002475.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000518.jpg", "gt_class": "a / art studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006561.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006523.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007446.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000560.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006973.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007720.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001842.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006641.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004810.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000700.jpg", "gt_class": "f / food court", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005803.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004768.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004379.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001650.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003597.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001929.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003579.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005203.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004647.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001163.jpg", "gt_class": "a / airfield", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005007.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001994.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001325.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001466.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004310.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002089.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002350.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003054.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001241.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000871.jpg", "gt_class": "l / lawn", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002962.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002367.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008931.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000336.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001939.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000754.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001214.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007005.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000706.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006454.jpg", "gt_class": "c / coast", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003453.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004879.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004991.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006435.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003271.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006909.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002874.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001302.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002686.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004222.jpg", "gt_class": "y / yard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006076.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003559.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004587.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004983.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000505.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007161.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000455.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002111.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007631.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002394.jpg", "gt_class": "p / pavilion", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003356.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000174.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003128.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000291.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005201.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001200.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003117.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003024.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002603.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002085.jpg", "gt_class": "m / moat / water", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003049.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002529.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000395.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004135.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001788.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004657.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004736.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003202.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005149.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005528.jpg", "gt_class": "r / repair shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005198.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003308.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002006.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003936.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004632.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005311.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005666.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005631.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005199.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000231.jpg", "gt_class": "c / computer room", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000839.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008442.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001871.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004732.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001879.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007163.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002182.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006589.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002935.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007513.jpg", "gt_class": "p / parking garage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007529.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005793.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003771.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001151.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008378.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003398.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004714.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002165.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001578.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004728.jpg", "gt_class": "b / bullring", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006025.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000590.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007306.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000669.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000584.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003190.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003218.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002448.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000482.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002032.jpg", "gt_class": "s / ski resort", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004827.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002514.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004291.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002895.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005611.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006797.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008254.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004699.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008884.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003028.jpg", "gt_class": "p / picnic area", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004995.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002156.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005248.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001431.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004206.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006777.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003661.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002276.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001402.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007093.jpg", "gt_class": "f / field road", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001473.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002749.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003997.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001903.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001483.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002814.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001770.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004497.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000442.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007447.jpg", "gt_class": "l / laundromat", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000040.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006750.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004803.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001721.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006258.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006943.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003783.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004190.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006633.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003244.jpg", "gt_class": "b / beach", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003530.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005915.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001153.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005385.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002159.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004952.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006409.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006816.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004386.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006886.jpg", "gt_class": "g / grotto", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004371.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004200.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003715.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004873.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007596.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000160.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008791.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002982.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005164.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004725.jpg", "gt_class": "w / windmill", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003451.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005020.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001596.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006183.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006963.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004036.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002304.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005700.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003892.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005423.jpg", "gt_class": "a / amphitheater", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006277.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001340.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000980.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005235.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002720.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000835.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003207.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002071.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001689.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002409.jpg", "gt_class": "b / bookstore", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002091.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005993.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000856.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001348.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001259.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000323.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006082.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000150.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001160.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004289.jpg", "gt_class": "s / street", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004897.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000401.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006937.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002042.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004762.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000110.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001758.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001452.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005636.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003212.jpg", "gt_class": "c / church / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007638.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003769.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004908.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004496.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005601.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005622.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007183.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001868.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003826.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003026.jpg", "gt_class": "b / ball pit", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004595.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007180.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003083.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001696.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001877.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003719.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000784.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001001.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003729.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004972.jpg", "gt_class": "t / tower", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007933.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001000.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004416.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002146.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001769.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006313.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000862.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009358.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003619.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001083.jpg", "gt_class": "a / attic", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008457.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001996.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007977.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004047.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001235.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006176.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000985.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004414.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004529.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005938.jpg", "gt_class": "c / clothing store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004654.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003957.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000610.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002013.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006978.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001786.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000791.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001837.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005414.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004221.jpg", "gt_class": "d / diner / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001933.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005137.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001313.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000369.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001679.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000116.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003969.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004326.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001560.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000034.jpg", "gt_class": "r / racecourse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005152.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005432.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000272.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002485.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006447.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004387.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006402.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000053.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001736.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004519.jpg", "gt_class": "a / arena / hockey", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005704.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007991.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002450.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007144.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001563.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003480.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006667.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003828.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006384.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003714.jpg", "gt_class": "c / conference center", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008064.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009097.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002570.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005538.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001367.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001951.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007033.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006089.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007549.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000180.jpg", "gt_class": "c / cottage", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002648.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000064.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005084.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005244.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000366.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007459.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007884.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004182.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001732.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003444.jpg", "gt_class": "b / ballroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008335.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002277.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002149.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001386.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000623.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002115.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000484.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006685.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002498.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006080.jpg", "gt_class": "t / toyshop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002779.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002811.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005190.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005261.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000279.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000926.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002658.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000362.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004273.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002414.jpg", "gt_class": "s / stadium / soccer", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004260.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003200.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001691.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001600.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004652.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001940.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002295.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000861.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002112.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002312.jpg", "gt_class": "k / kitchen", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007572.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005407.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000734.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000355.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009712.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007838.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005238.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006451.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007973.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003102.jpg", "gt_class": "s / shopping mall / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002923.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005485.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003818.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000194.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004025.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002175.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001919.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002539.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000164.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005451.jpg", "gt_class": "l / lake / natural", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009060.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000978.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003393.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001209.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004668.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003078.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005714.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000952.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003560.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001869.jpg", "gt_class": "b / bazaar / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005821.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003104.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000188.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000418.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002480.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005226.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006045.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003270.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000029.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005165.jpg", "gt_class": "j / japanese garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000726.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001960.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000089.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001894.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004963.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004136.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003592.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003497.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004901.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003009.jpg", "gt_class": "m / martial arts gym", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005805.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001558.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001485.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001727.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002279.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002538.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003143.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003924.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003042.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003450.jpg", "gt_class": "b / butchers shop", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001918.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001659.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000381.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003434.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001728.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003237.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002936.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002641.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003861.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003831.jpg", "gt_class": "a / amusement park", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005549.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004425.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005924.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004157.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003023.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001893.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007134.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005085.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001878.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002887.jpg", "gt_class": "n / nursery", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001318.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006067.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004842.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003525.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001362.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008219.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006357.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008731.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003433.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008858.jpg", "gt_class": "h / hardware store", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004973.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002550.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002766.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005679.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004892.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000276.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002597.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003277.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002026.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003349.jpg", "gt_class": "p / pharmacy", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005053.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003225.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000854.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000531.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006807.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003420.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000358.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007128.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007001.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001540.jpg", "gt_class": "g / gazebo / exterior", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006610.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001897.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004006.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000644.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000992.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007271.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004008.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001991.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001517.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003745.jpg", "gt_class": "b / building facade", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004428.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003635.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002843.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001923.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000991.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000814.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005166.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004052.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002679.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006249.jpg", "gt_class": "b / badlands", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006552.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005337.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007632.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005009.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001968.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005867.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005703.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001399.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005169.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002423.jpg", "gt_class": "r / restaurant patio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004039.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003391.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004004.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004856.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003634.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003864.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003153.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003137.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003705.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004138.jpg", "gt_class": "a / apartment building / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001716.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002589.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001245.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000457.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003201.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001358.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002241.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004349.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003066.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004145.jpg", "gt_class": "m / music studio", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000452.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001066.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003332.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003825.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003010.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003652.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000138.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003775.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000415.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002328.jpg", "gt_class": "b / basement", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000661.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007040.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004548.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004620.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005640.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000543.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000305.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001742.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001588.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001909.jpg", "gt_class": "o / orchard", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006220.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002456.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001239.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001422.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000220.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005976.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002081.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004954.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005953.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003060.jpg", "gt_class": "s / skyscraper", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003292.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002880.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006565.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003302.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008458.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008600.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005330.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006522.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002891.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005973.jpg", "gt_class": "l / lighthouse", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002052.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005920.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006640.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002574.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001327.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003171.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007122.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008084.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005187.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001098.jpg", "gt_class": "s / stage / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003807.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004421.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000850.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005756.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000989.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000679.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004688.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000115.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003641.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002847.jpg", "gt_class": "z / zen garden", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000910.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000304.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003930.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007439.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001636.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006787.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003079.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006246.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005200.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007554.jpg", "gt_class": "g / general store / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002419.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002235.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002060.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001705.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002141.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001320.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001439.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004733.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007168.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002846.jpg", "gt_class": "e / elevator lobby", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003252.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000260.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005332.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002164.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006467.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006408.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00005798.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003458.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002125.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002124.jpg", "gt_class": "k / kindergarden classroom", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009862.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006479.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001116.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007988.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009389.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00008530.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006623.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006580.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00009247.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004709.jpg", "gt_class": "s / synagogue / outdoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000313.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006686.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004080.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004663.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001103.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003414.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00003344.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006586.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000062.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000853.jpg", "gt_class": "a / army base", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00001247.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004511.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00004804.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006665.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006172.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007905.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00007696.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00000472.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00002820.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
+{"dataset": "places365", "img_path": "Places365_val_00006632.jpg", "gt_class": "b / basketball court / indoor", "pred_class": "", "top_concepts": [], "concept_weights": []}
