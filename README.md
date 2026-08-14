@@ -4,9 +4,9 @@
 
 **Yusuf Meric Karadag &nbsp;·&nbsp; Gulay Oklan &nbsp;·&nbsp; Seref Baris Cagliyan &nbsp;·&nbsp; Umut Ozdemir &nbsp;·&nbsp; Emre Akbas**
 
-ECCV 2026 Workshop on Explainable Computer Vision (eXCV)
+[ECCV 2026 Workshop on Explainable Computer Vision (eXCV)] (https://excv-workshop.github.io)
 
-[Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Workshop](https://excv-workshop.github.io) &nbsp;|&nbsp; [Leaderboard](#leaderboard) &nbsp;|&nbsp; [Citation](#citation)
+[Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Leaderboard](#leaderboard) &nbsp;|&nbsp; [Citation](#citation)
 
 </div>
 
@@ -105,7 +105,7 @@ CBX-Bench scores are computed with the validated 1–9 score-sum MLLM council an
 
 CBX-Bench is a living benchmark. Authors of new CBM methods can submit predictions and top-5 concept contributions; we score them with the validated MLLM council and add the method to the [leaderboard](#leaderboard).
 
-Submit by **opening a GitHub issue**. One issue per method (or per method version). Unpublished and in-progress work is welcome: you do not need a paper to get a CBX-Bench score.
+Submit by **opening a GitHub issue**. One issue per method (or per method version). Unpublished and in-progress work is welcome: you do not need a published paper to get a CBX-Bench score.
 
 ### 1. Fill the official templates
 
