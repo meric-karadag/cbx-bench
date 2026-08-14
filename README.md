@@ -6,7 +6,7 @@
 
 [ECCV 2026 Workshop on Explainable Computer Vision (eXCV)](https://excv-workshop.github.io)
 
-[Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Leaderboard](#leaderboard) &nbsp;|&nbsp; [Citation](#citation)
+[Paper](#) &nbsp;|&nbsp; [Website](https://meric-karadag.github.io/CBX-Bench/) &nbsp;|&nbsp; [Leaderboard](#Leaderboard (Last Updated: 14.08.2026)) &nbsp;|&nbsp; [Citation](#citation)
 
 </div>
 
